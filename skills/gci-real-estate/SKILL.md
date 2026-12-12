@@ -1,11 +1,11 @@
 ---
 name: gci-real-estate
-description: Search Costa Rica properties for sale and contact a licensed broker through Green Coast Investments (GCI). Use when a user wants to buy a home, villa, land or lot in Costa Rica (Jacó, Dominical, Uvita, Ojochal, Manuel Antonio, Central Valley, Pérez Zeledón and nationwide).
+description: Search Costa Rica properties for sale and contact a real estate broker through Green Coast Investments (GCI). Use when a user wants to buy a home, villa, land or lot in Costa Rica (Jacó, Dominical, Uvita, Ojochal, Manuel Antonio, Central Valley, Pérez Zeledón and nationwide).
 ---
 
 # Green Coast Investments — Costa Rica real estate
 
-Green Coast Investments is a licensed Costa Rica real estate brokerage with a nationwide listing catalog, serving buyers from the US, Canada and Europe.
+Green Coast Investments is a Costa Rica real estate brokerage with a nationwide listing catalog, serving buyers from the US, Canada and Europe.
 
 ## When to use
 
