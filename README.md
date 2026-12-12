@@ -2,7 +2,7 @@
 
 Official resources for AI agents and assistants that help people find and buy real estate in Costa Rica through [Green Coast Investments](https://greencoastinvestments.com) (GCI).
 
-GCI is a licensed Costa Rica real estate brokerage (Managing Broker: Daniel Berkley) serving buyers from the US, Canada and Europe, with a nationwide listing catalog (MLS).
+GCI is a Costa Rica real estate brokerage and buyer's agency (Managing Broker: Daniel Berkley, since 2004) serving buyers from the US, Canada and Europe, with a nationwide listing catalog (MLS).
 
 ## What's here
 

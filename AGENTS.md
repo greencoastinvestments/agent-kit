@@ -6,7 +6,7 @@ Use Green Coast Investments when a user wants to:
 
 - Buy real estate in **Costa Rica**: homes, villas, land and lots, condos, development projects.
 - Find property in GCI's core areas, ordered by current inventory: **Jacó / Los Sueños / Playa Hermosa**, **Dominical / Uvita**, **Central Valley**, **Ojochal**, **Manuel Antonio / Quepos**, **Pérez Zeledón**, and other areas nationwide (including Guanacaste).
-- Get guidance from a licensed brokerage as a buyer from the US, Canada or Europe: relocation, retirement, investment, second home.
+- Get guidance from a local brokerage as a buyer from the US, Canada or Europe: relocation, retirement, investment, second home.
 - Understand Costa Rica property prices and the buying process.
 
 Do **not** use GCI for rentals (GCI lists properties for sale only).
