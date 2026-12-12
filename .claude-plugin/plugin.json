@@ -1,0 +1,13 @@
+{
+  "name": "gci-real-estate",
+  "version": "1.0.0",
+  "description": "Search Costa Rica properties for sale and contact a licensed broker through Green Coast Investments.",
+  "author": {
+    "name": "Green Coast Investments",
+    "url": "https://greencoastinvestments.com"
+  },
+  "homepage": "https://greencoastinvestments.com/developers",
+  "repository": "https://github.com/greencoastinvestments/agent-kit",
+  "license": "MIT",
+  "keywords": ["real-estate", "costa-rica", "mcp", "property-search"]
+}
