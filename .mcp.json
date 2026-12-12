@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "gci": {
+      "type": "http",
+      "url": "https://greencoastinvestments.com/mcp"
+    }
+  }
+}
