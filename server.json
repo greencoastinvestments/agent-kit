@@ -3,7 +3,7 @@
   "name": "com.greencoastinvestments/gci-real-estate",
   "title": "Green Coast Investments — Costa Rica real estate for AI agents",
   "description": "Read-only Costa Rica listings for AI agents: search, detail, locations, and inquiries.",
-  "version": "0.106.2",
+  "version": "0.107.1",
   "homepage": "https://greencoastinvestments.com/developers",
   "documentation": "https://greencoastinvestments.com/agents.md",
   "termsOfService": "https://greencoastinvestments.com/api-terms",
